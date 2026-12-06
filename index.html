@@ -115,14 +115,32 @@
     .closing p{font-size:11px;letter-spacing:3px;text-transform:uppercase}
     footer{text-align:center;padding:20px;color:#a58b8b;font-size:9px;letter-spacing:2px;background:#fffaf7}
     @media(max-width:620px){
-      section{padding:68px 18px}
-      .family-grid{grid-template-columns:1fr}
-      .event-card{grid-template-columns:1fr}
-      .event-card img{height:230px;min-height:0}
-      .gallery-grid{gap:9px}
-      .gallery-grid figure:first-child img{min-height:360px}
-      .gallery-grid img{min-height:170px}
-    }
+
+      section{
+        padding:68px 18px;
+      }
+
+      .family-grid{
+        grid-template-columns:1fr;
+      }
+
+      .event-card{
+        grid-template-columns:1fr;
+      }
+
+      .event-card img{
+        height:230px;
+        min-height:0;
+      }
+
+      .gallery-grid{
+        grid-template-columns:1fr;
+        gap:12px;
+      }
+
+      .gallery-grid img{
+        height:280px;
+      }
 
     .countdown{
     padding:100px 20px;
