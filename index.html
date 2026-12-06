@@ -76,7 +76,10 @@
     object-fit:cover;
     transition:transform .7s;
     }
-    .gallery-grid figure:first-child img{min-height:490px}
+    .gallery-grid figure:first-child img{
+    min-height:490px;
+    object-position:center 20%;
+    }
     .gallery-grid figure:hover img{transform:scale(1.035)}
     .event{background:var(--cream)}
     .event-card{display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);margin:34px auto 0;max-width:780px;background:white;box-shadow:0 12px 35px #805b5b12;text-align:left}
