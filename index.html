@@ -65,24 +65,35 @@
     .family-card{padding:25px 12px;border:1px solid #ead8d4;background:#fffdfb}
     .family-card h3{font:500 25px 'Cormorant Garamond';color:var(--rose-dark);margin:0 0 9px}
     .family-card p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
-    .gallery{background:#f8eeee}
-    .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:35px;align-items:center}
-    .gallery-grid figure{margin:0;overflow:hidden;background:#ead8d4}
-    .gallery-grid figure:first-child{grid-row:span 2}
-    .gallery-grid img{
+.gallery{
+    background:#f8eeee;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin-top:35px;
+}
+
+.gallery-grid figure{
+    margin:0;
+    overflow:hidden;
+    background:#ead8d4;
+    border-radius:18px;
+}
+
+.gallery-grid img{
     width:100%;
-    height:100%;
-    min-height:220px;
+    aspect-ratio:1/1;
     object-fit:cover;
+    display:block;
     transition:transform .7s;
-    }
-    .gallery-grid figure:first-child img{
-    min-height:490px;
-    object-position:center 20%;
-    }
-    
-    
-    .gallery-grid figure:hover img{transform:scale(1.035)}
+}
+
+.gallery-grid figure:hover img{
+    transform:scale(1.05);
+}
     .event{background:var(--cream)}
     .event-card{display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);margin:34px auto 0;max-width:780px;background:white;box-shadow:0 12px 35px #805b5b12;text-align:left}
     .event-card img{width:100%;height:100%;min-height:280px;object-fit:cover}
