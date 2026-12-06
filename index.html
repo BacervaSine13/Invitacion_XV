@@ -66,37 +66,32 @@
     .family-card h3{font:500 25px 'Cormorant Garamond';color:var(--rose-dark);margin:0 0 9px}
     .family-card p{font-size:12px;line-height:1.9;color:var(--muted);margin:0}
     .gallery{background:#f8eeee}
-    .gallery-grid{
-        display:grid;
-        grid-template-columns:1fr 1fr;
-        gap:14px;
-        margin-top:35px;
-        align-items:start;
-    }
+.gallery-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+    margin-top:35px;
+    align-items:start;
+}
 
-    .gallery-grid figure{
-        margin:0;
-        overflow:hidden;
-        background:#ead8d4;
-    }
+.gallery-grid figure{
+    margin:0;
+    overflow:hidden;
+    background:#ead8d4;
+}
 
-    /* baja la columna derecha */
-    .gallery-grid figure:nth-child(2),
-    .gallery-grid figure:nth-child(4){
-        margin-top:60px;
-    }
+.gallery-grid figure:nth-child(2),
+.gallery-grid figure:nth-child(4){
+    margin-top:60px;
+}
 
-    .gallery-grid img{
-        width:100%;
-        height:auto;      /* mantiene proporción original */
-        display:block;
-        transition:transform .7s;
-        object-fit:contain;
-    }
-
-    .gallery-grid figure:hover img{
-        transform:scale(1.03);
-    }
+.gallery-grid img{
+    width:100%;
+    height:auto;
+    display:block;
+    transition:transform .7s;
+}
+    
     .event{background:var(--cream)}
     .event-card{display:grid;grid-template-columns: minmax(0,1fr) minmax(0,1fr);margin:34px auto 0;max-width:780px;background:white;box-shadow:0 12px 35px #805b5b12;text-align:left}
     .event-card img{width:100%;height:100%;min-height:280px;object-fit:cover}
@@ -114,24 +109,19 @@
     .closing h2{color:white;font-size:clamp(48px,10vw,82px);margin:20px 0}
     .closing p{font-size:11px;letter-spacing:3px;text-transform:uppercase}
     footer{text-align:center;padding:20px;color:#a58b8b;font-size:9px;letter-spacing:2px;background:#fffaf7}
-    @media(max-width:620px){
+@media(max-width:620px){
 
-      section{
-        padding:68px 18px;
-      }
+    .gallery-grid{
+        grid-template-columns:1fr 1fr;
+        gap:8px;
+    }
 
-      .family-grid{
-        grid-template-columns:1fr;
-      }
+    .gallery-grid figure:nth-child(2),
+    .gallery-grid figure:nth-child(4){
+        margin-top:30px;
+    }
 
-      .event-card{
-        grid-template-columns:1fr;
-      }
-
-      .event-card img{
-        height:230px;
-        min-height:0;
-      }
+}
 
       .gallery-grid{
         grid-template-columns:1fr;
