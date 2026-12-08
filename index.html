@@ -116,33 +116,25 @@
     .closing h2{color:white;font-size:clamp(48px,10vw,82px);margin:20px 0}
     .closing p{font-size:11px;letter-spacing:3px;text-transform:uppercase}
     footer{text-align:center;padding:20px;color:#a58b8b;font-size:9px;letter-spacing:2px;background:#fffaf7}
-    @media(max-width:620px){
+    @media (max-width:620px){
 
-      section{
-        padding:68px 18px;
-      }
+    .gallery-grid{
+        grid-template-columns:1fr 1fr;
+        gap:8px;
+    }
 
-      .family-grid{
-        grid-template-columns:1fr;
-      }
+    .gallery-grid figure:nth-child(2),
+    .gallery-grid figure:nth-child(4){
+        margin-top:25px;
+    }
 
-      .event-card{
-        grid-template-columns:1fr;
-      }
+    .gallery-grid img{
+        width:100%;
+        height:auto;
+        display:block;
+    }
 
-      .event-card img{
-        height:230px;
-        min-height:0;
-      }
-
-      .gallery-grid{
-        grid-template-columns:1fr;
-        gap:12px;
-      }
-
-      .gallery-grid img{
-        height:280px;
-      }
+}
 
 }
 
